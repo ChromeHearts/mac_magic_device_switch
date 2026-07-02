@@ -34,7 +34,7 @@ This utility works by:
 
 ## How to Switch Devices Wirelessly
 
-1. Put the other Mac to sleep (or turn off its Bluetooth).
+1. Put the other Mac to sleep (or turn off its Bluetooth).  If you can't do that, you can also power cycle your magic devices when the script is trying to connect.
 2. **Wake the devices:** Click the trackpad and tap a key on the keyboard a few times so they start searching/blinking.
 3. **Double-click** the **`Connect_Magic_Devices.command`** icon on your Desktop.
 4. A terminal window will open, wirelessly unpair and re-pair both devices, and connect them. You can press any key to close the window when finished.
